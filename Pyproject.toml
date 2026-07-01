@@ -1,0 +1,9 @@
+[project]
+name = "rc-batch"
+version = "0.1.0"
+description = "RealityScan 2.0.1 batch photogrammetry pipeline — Opéra Paris 2026"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+rc-batch = "rc_batch_gui:RCScanGUI"

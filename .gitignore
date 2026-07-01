@@ -1,0 +1,19 @@
+# Progress and logs
+rc_progress.json
+*.log
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# XML settings (user-specific exports from RealityScan)
+# unwrap_settings.xml
+# export_settings.xml
+# (uncomment the lines above if you don't want to commit your XML settings)
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
